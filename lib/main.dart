@@ -8,16 +8,6 @@ void main() {
 class ContactApp extends StatefulWidget {
   const ContactApp({super.key});
 
-  // @override
-  // Widget build(BuildContext context) {
-  //   return MaterialApp(
-  //     title: 'Contact App',
-  //     debugShowCheckedModeBanner: false,
-  //     theme: ThemeData(primarySwatch: Colors.teal),
-  //     home: ContactListScreen(onToggleTheme: () {  }, isDarkMode: null,),
-  //   );
-  // }
-
   @override
   State<ContactApp> createState() => _MyAppState();
 }
